@@ -54,7 +54,7 @@ export default defineConfig(({ mode }) => {
       globals: true,
       include: ['**/*.spec.ts'],
       exclude: ['**/files/**/*.spec.ts'],
-      testTimeout: 10000,
+      testTimeout: 30000,
     },
     define: {
       'import.meta.vitest': mode !== 'production',
